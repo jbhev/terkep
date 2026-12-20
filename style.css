@@ -1,3 +1,12 @@
 header, footer{
     text-align: center;
 }
+#terkep{
+    display: block;
+}
+#menetrend{
+    display: none;
+}
+#vonatok{
+    display: none;
+}
