@@ -13,3 +13,12 @@ header, footer, h1{
 #vonatok{
     display: none;
 }
+#moz{
+    display: block;
+}
+#mot{
+    display: none;
+}
+#szk{
+    display: none;
+}
