@@ -3,8 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <title>JB-HÉV térképes informálódás, menetrend</title>
-    <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+        header, footer, h1{
+            text-align: center;
+        }
+        #terkep{
+            display: block;
+        }
+        #menetrend{
+            display: none;
+        }
+        #vonatok{
+            display: none;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -43,53 +59,13 @@
                 <button>Sz</button>
                 <div id="moz">
                     <h1>Villanymozdonyok</h1>
-                    <table>
-                        <tr>
-                            <th>kép</th>
-                            <th>típus</th>
-                            <th>fűtés</th>
-                            <th>darab</th>
-                            <th>engedélyezett sebesség</th>
-                        </tr>
-                    </table>
                     <h1>Dízelmozdonyok</h1>
-                    <table>
-                        <tr>
-                            <th>kép</th>
-                            <th>típus</th>
-                            <th>fűtés</th>
-                            <th>darab</th>
-                            <th>engedélyezett sebesség</th>
-                        </tr>
-                    </table>
                 </div>
                 <div id="mot">
                     <h1>Villamosmotorvonat</h1>
-                    <table>
-                        <tr>
-                            <th>kép</th>
-                        </tr>
-                    </table>
                     <h1>Dízelmotorvonatok</h1>
-                    <table>
-                        <tr>
-                            <th>kép</th>
-                        </tr>
-                    </table>
                 </div>
                 <div id="szk">
-                    <table>
-                        <tr>
-                            <th>kép</th>
-                            <th>típus</th>
-                            <th>utastér</th>
-                            <th>osztály</th>
-                            <th>ülőhely</th>
-                            <th>engedélyezett sebesség</th>
-                            <th>darab</th>
-                            <th>klíma</th>
-                        </tr>
-                    </table>
                 </div>
             </nav>
         </div>
