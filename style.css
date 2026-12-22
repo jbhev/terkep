@@ -4,6 +4,9 @@ body{
 header, footer, h1{
     text-align: center;
 }
+.kereso{
+    display: block;
+}
 #terkep{
     display: block;
 }
